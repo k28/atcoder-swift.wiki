@@ -1,4 +1,3 @@
-Welcome to the atcoder-swift wiki!
 
 ## Swift 5.xで提出できるリンク
 
